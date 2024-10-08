@@ -1,1 +1,1 @@
-Welcome to the cronus wiki!
+Welcome to the Cronus wiki!
