@@ -1,7 +1,6 @@
 ## ESP32 Dev Board
 
 You can use any other ESP32 dev board with enough flash memory to hold the firmware and OTA updates.
-
 I used a 44-pin double type-C ESP32-S3 board since I had it in my storage.
 You can [find it on AliExpress](https://www.aliexpress.com/w/wholesale-ESP32-Dual-Type-C-Development-Board.html).
 
