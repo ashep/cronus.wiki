@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Bill Of Materials](BillOfMaterials)
+* [Bill Of Materials](Bill-of-Materials)
 * Enclosure
   * [Plastic](PlasticEnclosure)
   * [Plywood](PlywoodEnclosure)
