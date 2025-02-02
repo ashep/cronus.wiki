@@ -1,3 +1,4 @@
 * [Home](Home)
 * Enclosure
-  * [Plastic](EnclosurePlastic)
+  * [Plastic](PlasticEnclosure)
+  * [Plywood](PlywoodEnclosure)
