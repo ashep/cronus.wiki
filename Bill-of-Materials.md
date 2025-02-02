@@ -30,17 +30,19 @@ from [AliExpress](https://www.aliexpress.com/w/wholesale-DS3231-module.html).
 If you use the dev boards mentioned above, you can connect them using wires or using “motherboard”, which speeds up the
 assembly process and makes connections more reliable.
 
-In the [schematic/gerber](https://github.com/ashep/cronus/schematic/gerber) directory, you can find ready to use Gerber
+In the [schematic/gerber](https://github.com/ashep/cronus/tree/main/schematic/gerber) directory, you can find ready to
+use Gerber
 files that you could send to your favourite PCB manufacturer like JLC PCB or PCB Way.
 
 ![Motherboard ](img/bom/mboard-01.jpg)
 
 The PCB is simple and single-sided, so the manufacturing process is easy. In
-the [schematic/gcode](https://github.com/ashep/cronus/schematic/gcode) directory, you can find G-code files suitable
+the [schematic/gcode](https://github.com/ashep/cronus/tree/main/schematic/gcode) directory, you can find G-code files
+suitable
 for producing homemade PCBs using a CNC router.
 
-The files are generated from the sources by [genpcb.sh](https://github.com/ashep/cronus/schematic/genpcb.sh) script,
-which uses the [pcb2gcode](https://github.com/pcb2gcode/pcb2gcode) tool.
+The files are generated from the sources by [genpcb.sh](https://github.com/ashep/cronus/tree/main/schematic/genpcb.sh)
+script, which uses the [pcb2gcode](https://github.com/pcb2gcode/pcb2gcode) tool.
 
 ![Motherboard](img/bom/mboard-02.jpg)
 
