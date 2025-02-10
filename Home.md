@@ -1,5 +1,3 @@
-# Cronus
-
 A minimalistic digital clock.
 
 1. [Circuit Diagram](01.-Circuit-Diagram)
